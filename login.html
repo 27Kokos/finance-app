@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход - Finance Control</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Хедер с логотипом -->
+    <header class="header">
+        <a href="index.html" class="logo">kokodjam</a>
+    </header>
+
+    <!-- Динамический фон -->
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="container auth-container">
+        <div class="glass-card auth-card login-card animate-fade-in">
+            <h2>Войти в аккаунт</h2>
+                <p class="auth-subtitle"><span class="dynamic-greeting"></span> Введите свои данные для входа</p>
+
+            <form class="auth-form" id="loginForm">
+                <div class="form-group">
+                    <label for="loginUsername">Имя пользователя или Email</label>
+                    <input type="text" id="loginUsername" class="form-input" placeholder="Введите логин или email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Пароль</label>
+                    <div class="password-input">
+                        <input type="password" id="loginPassword" class="form-input" placeholder="Введите ваш пароль" required>
+                        <button type="button" class="password-toggle" aria-label="Показать пароль"></button>
+                    </div>
+                </div>
+
+                <div class="form-group" style="text-align: right;">
+                    <a href="#" style="color: #4f46e5; text-decoration: none; font-size: 0.9rem;">Забыли пароль?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary auth-button">
+                    <span class="btn-text">Войти</span>
+                    <span class="btn-loading" style="display: none;">Загрузка...</span>
+                </button>
+            </form>
+
+            <div class="auth-links">
+                Нет аккаунта? <a href="register.html">Зарегистрироваться</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>

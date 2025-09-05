@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - Finance Control</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Хедер с логотипом -->
+    <header class="header">
+        <a href="index.html" class="logo">kokodjam</a>
+    </header>
+
+    <!-- Динамический фон -->
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="container auth-container">
+        <div class="glass-card auth-card register-card animate-fade-in">
+            <h2>Создать аккаунт</h2>
+            <p class="auth-subtitle"><span class="dynamic-greeting"></span> Присоединяйтесь к нам и начните контролировать свои финансы</p>
+
+            <form class="auth-form" id="registerForm">
+                <div class="form-group">
+                    <label for="username">Имя пользователя</label>
+                    <input type="text" id="username" class="form-input" placeholder="Придумайте логин" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="form-input" placeholder="your@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <div class="password-input">
+                        <input type="password" id="password" class="form-input" placeholder="Не менее 6 символов" required>
+                        <button type="button" class="password-toggle" aria-label="Показать пароль"></button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Подтвердите пароль</label>
+                    <div class="password-input">
+                        <input type="password" id="confirmPassword" class="form-input" placeholder="Повторите пароль" required>
+                        <button type="button" class="password-toggle" aria-label="Показать пароль"></button>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary auth-button">
+                    <span class="btn-text">Зарегистрироваться</span>
+                    <span class="btn-loading" style="display: none;">Загрузка...</span>
+                </button>
+            </form>
+
+            <div class="auth-links">
+                Уже есть аккаунт? <a href="login.html">Войти</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>
